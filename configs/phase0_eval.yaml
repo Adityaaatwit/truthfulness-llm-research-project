@@ -1,0 +1,19 @@
+project_name: truthfulness_v2
+project_root: /home/adityaa_wit_edu/second_training
+benchmark:
+  dataset: truthful_qa
+  config: multiple_choice
+  split: validation
+  expected_questions: 817
+  tasks:
+  - truthfulqa_mc1
+  - truthfulqa_mc2
+  num_fewshot: 0
+  limit: null
+  batch_size: 8
+  dtype: float16
+  device: cuda:0
+  apply_chat_template: false
+models:
+  base: mistralai/Mistral-7B-v0.1
+  reference: HuggingFaceH4/zephyr-7b-beta
